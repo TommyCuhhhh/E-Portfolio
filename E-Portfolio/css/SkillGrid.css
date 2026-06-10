@@ -1,0 +1,56 @@
+
+                /* Skill buttons */
+                .skill-button{
+                    padding: 0.45rem 0.75rem;
+                    margin: 0.35rem;
+                    border: 1px solid #ccc;
+                    background: #f8f8f8;
+                    border-radius: 6px;
+                    cursor: pointer;
+                    font-size: 0.95rem;
+                }
+                .skill-button:focus{
+                    outline: 2px solid #4a90e2;
+                    outline-offset: 2px;
+                }
+
+                /* Modal backdrop & centering */
+                #skill-modal{
+                    position: fixed;
+                    inset: 0;
+                    display: none;
+                    align-items: center;
+                    justify-content: center;
+                    background: rgba(0,0,0,0.5);
+                    z-index: 9999;
+                }
+
+                /* Modal box */
+                #skill-modal .modal-content{
+                    background: #fff;
+                    padding: 1rem 1.25rem;
+                    border-radius: 8px;
+                    max-width: 480px;
+                    width: 90%;
+                    box-shadow: 0 8px 24px rgba(0,0,0,0.2);
+                    position: relative;
+                }
+
+                /* Close button */
+                .modal-close{
+                    position: absolute;
+                    top: 8px;
+                    right: 10px;
+                    background: none;
+                    border: none;
+                    font-size: 1.25rem;
+                    cursor: pointer;
+                }
+                .modal-close:focus{
+                    outline: 2px solid #4a90e2;
+                    outline-offset: 2px;
+                }
+
+                /* Modal text spacing */
+                #skill-modal h3{ margin: 0 0 0.5rem 0; }
+                #skill-modal p{ margin: 0; }

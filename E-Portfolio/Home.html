@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My E-Portfolio</title>
+    <link rel="stylesheet" href="css/Home.css">
+    <link rel="stylesheet" href="css/SkillGrid.css">
+</head>
+<body>
+
+    <header class="page-header">
+        <div class="logo"><a href="Home.html">Thomas Main</a></div>
+        <nav class="main-nav">
+            <ul class="nav-list">
+                <li class="nav-item"><a href="Home.html" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="projects.html" class="nav-link">Projects</a></li>
+                <li class="nav-item"><a href="aboutme.html" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero-section">
+        <div class="hero-text">
+            <h1>Thomas Main E-Portfolio</h1>
+            <p>I am passionate about computing and technology, with a particular interest in Web Development, 
+                Software development and Game development. Through developing a range of web-based projects 
+                using technologies such as HTML, CSS, and JavaScript, I have built strong foundations in programming, 
+                problem-solving, and user-focused design. These experiences have strengthened my technical skills and 
+                adaptability, providing a solid platform for further development in areas such as game development and 
+                software engineering.</p>
+            <a href="projects.html" class="cta-button">View My Work</a>
+        </div>
+        <div class="hero-image">
+            
+
+            <!-- <img src="img/DogCoding.jpg" alt="Doggo"> -->
+
+        </div>
+    </section>
+
+    <main class="main-content">
+        <section class="section-skills">
+            <h2 class="section-title">My Skills</h2>
+            <div class="skill-grid">
+                <button class="skill-button" type="button" data-title="HTML5" data-desc="HTML5 is the standard markup language used to structure content on the web. It defines elements like headings, paragraphs, links, images, and forms.">HTML5</button>
+                <button class="skill-button" type="button" data-title="CSS3" data-desc="CSS3 is used to style HTML content — layout, colors, fonts, animations, and responsive designs.">CSS3</button>
+                <button class="skill-button" type="button" data-title="JavaScript" data-desc="JavaScript is the programming language of the web that adds interactivity, DOM manipulation, and logic to web pages.">JavaScript</button>
+                <button class="skill-button" type="button" data-title="UI/UX Design" data-desc="UI/UX Design focuses on creating interfaces that are both visually appealing (UI) and usable / satisfying for users (UX).">UI/UX Design</button>
+                <button class="skill-button" type="button" data-title="React.JS" data-desc="React.JS is a JavaScript library for building user interfaces. It allows developers to create reusable UI components and manage the state of their applications effectively.">React.JS</button>
+                <button class="skill-button" type="button" data-title="JSON" data-desc=" (JavaScript Object Notation) is a lightweight and widely used format for storing and structuring data. It is used as a database solution to hold product and application data, which can then be accessed and displayed dynamically through React components.">JSON</button>
+
+                <!-- Simple modal for skill blurbs -->
+                <div id="skill-modal" role="dialog" aria-modal="true" aria-labelledby="skill-modal-title" aria-describedby="skill-modal-desc">
+                    <div class="modal-content">
+                        <button id="skill-modal-close" class="modal-close" aria-label="Close">&times;</button>
+                        <h3 id="skill-modal-title"></h3>
+                        <p id="skill-modal-desc"></p>
+                    </div>
+                </div>
+
+                <script src="js/PopUp.js"></script>
+            </div>
+        </section>
+    </main>
+
+    <footer class="page-footer">
+        <p>&copy; 2025 Thomas Main. All rights reserved.</p>
+        <div class="social-links">
+           <a href="https://www.linkedin.com/in/thomas-main-2aa76a262" class="social-icon">LinkedIn</a>
+            <a href="https://github.com/TommyCuhhhh" class="social-icon">GitHub</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

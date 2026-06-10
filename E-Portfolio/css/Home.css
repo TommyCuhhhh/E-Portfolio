@@ -1,0 +1,192 @@
+/* --- 1. Global Reset & Basic Styling --- */
+:root {
+    --primary-color: #1D2731;
+    --secondary-color: #333;
+    --background-color: #f4f4f9;
+    --text-color: #333;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: var(--text-color);
+    background-color: var(--background-color);
+}
+
+a {
+    text-decoration: none;
+    color: var(--primary-color);
+}
+
+/* --- 2. Header and Navigation --- */
+.page-header {
+    background: white;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    padding: 15px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: var(--secondary-color);
+}
+
+.nav-list {
+    list-style: none;
+    display: flex;
+}
+
+.nav-item {
+    margin-left: 20px;
+}
+
+.nav-link {
+    color: var(--secondary-color);
+    padding: 5px 10px;
+    transition: color 0.3s;
+    font-size: 1.2em;
+}
+
+.nav-link:hover {
+    color: #1D2731;
+    text-decoration: underline;
+    text-decoration-thickness: 3px;
+    text-underline-offset: 6px;
+    text-decoration-color: #1D2731;
+    font-size: 1.3em;
+}
+
+/* --- 3. Hero Section (The main banner) --- */
+.hero-section {
+    background: #e0f7fa; /* Light teal background */
+    padding: 80px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px; /* Space between text and image */
+    min-height: 400px;
+}
+
+.hero-text {
+    max-width: 600px;
+    
+}
+
+.hero-text h1 {
+    font-size: 3em;
+    margin-bottom: 10px;
+}
+
+.hero-text p {
+    font-size: 1.2em;
+    margin-bottom: 30px;
+    width:130%;
+}
+
+.cta-button {
+    display: inline-block;
+    background: var(--primary-color);
+    color: white;
+    padding: 12px 25px;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.cta-button:hover {
+    background-color: #0056b3;
+}
+
+.hero-image img {
+    width: 250px;
+    height: 250px;
+    border-radius: 100%; /* Makes it circular */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 0.9em;
+}
+
+/* --- 4. Main Content / Skills Section --- */
+.main-content {
+    padding: 50px 5%;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 2em;
+    color: var(--secondary-color);
+}
+
+.skill-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); /* Responsive grid */
+    gap: 20px;
+}
+
+.skill-card {
+    background: white;
+    padding: 20px;
+    text-align: center;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    font-weight: bold;
+    transition: transform 0.2s;
+}
+
+.skill-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 10px rgba(0,0,0,0.1);
+    background-color: var(--primary-color);
+}
+
+
+/* --- 5. Footer --- */
+.page-footer {
+    background: var(--secondary-color);
+    color: white;
+    text-align: center;
+    padding: 20px 5%;
+}
+
+.social-links {
+    margin-top: 10px;
+}
+
+.social-icon {
+    color: white;
+    margin: 0 10px;
+}
+
+/* --- 6. Basic Mobile Responsiveness (Optional but recommended) --- */
+@media (max-width: 768px) {
+    .page-header {
+        flex-direction: column;
+    }
+    .main-nav {
+        margin-top: 10px;
+    }
+    .nav-list {
+        justify-content: center;
+    }
+    .hero-section {
+        flex-direction: column; /* Stacks the text and image vertically */
+        text-align: center;
+        padding: 50px 5%;
+    }
+    .hero-image {
+        order: -1; /* Puts the image *before* the text on mobile */
+        margin-bottom: 20px;
+    }
+}

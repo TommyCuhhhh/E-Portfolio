@@ -1,0 +1,188 @@
+:root {
+    --primary-color: #1D2731;
+    --secondary-color: #333;
+    --background-color: #f4f4f9;
+    --text-color: #333;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: var(--text-color);
+    background-color: var(--background-color);
+}
+
+a {
+    text-decoration: none;
+    color: var(--primary-color);
+}
+
+
+
+
+.page-header {
+    background: white;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    padding: 15px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: var(--secondary-color);
+}
+
+.nav-list {
+    list-style: none;
+    display: flex;
+}
+
+.nav-item {
+    margin-left: 20px;
+}
+
+.nav-link {
+    color: var(--secondary-color);
+    padding: 5px 10px;
+    transition: color 0.3s;
+    font-size: 1.2em;
+}
+
+.nav-link:hover {
+    color: #1D2731;
+    text-decoration: underline;
+    text-decoration-thickness: 3px;
+    text-underline-offset: 6px;
+    text-decoration-color: #1D2731;
+    font-size: 1.3em;
+}
+
+.page-footer {
+    background: var(--secondary-color);
+    color: white;
+    text-align: center;
+    padding: 20px 5%;
+}
+
+.social-links {
+    margin-top: 10px;
+}
+
+.social-icon {
+    color: white;
+    margin: 0 10px;
+}
+
+
+/* --- Projects Page Specific Styles --- */
+
+.projects-page {
+    max-width: 1200px;
+    margin: 0 auto; /* Center the content */
+}
+
+.page-title {
+    text-align: center;
+    font-size: 2.5em;
+    margin-bottom: 10px;
+    color: var(--secondary-color);
+}
+
+.page-description {
+    text-align: center;
+    font-size: 1.1em;
+    margin-bottom: 50px;
+    color: #666;
+}
+
+/* --- Project Card Layout --- */
+.project-card {
+    background: white;
+    margin-bottom: 40px;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    
+    display: flex;
+    align-items: center; /* Vertically center image and text */
+    gap: 30px;
+}
+
+/* Reverse the layout for alternating projects (like Project 2) */
+.project-card.reverse-layout {
+    flex-direction: row-reverse;
+}
+
+/* --- Project Image Styling --- */
+.project-image {
+    flex: 1 1 45%; /* Image takes about 45% of the space */
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+.project-img {
+    width: 100%;
+    height: auto;
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+.project-card:hover .project-img {
+    transform: scale(1.03); /* Subtle zoom effect on hover */
+}
+
+/* --- Project Details Styling --- */
+.project-details {
+    flex: 1 1 55%; /* Details take about 55% of the space */
+}
+
+.project-title {
+    font-size: 1.8em;
+    color: var(--primary-color);
+    margin-bottom: 15px;
+}
+
+.project-description {
+    margin-bottom: 20px;
+    line-height: 1.7;
+    color: #555;
+}
+
+/* --- Project Links Styling --- */
+.project-link {
+    display: inline-block;
+    padding: 8px 15px;
+    border: 1px solid var(--primary-color);
+    border-radius: 5px;
+    margin-right: 15px;
+    font-size: 0.9em;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.project-link:hover {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+/* --- Mobile Responsiveness for Project Cards --- */
+@media (max-width: 900px) {
+    .project-card, 
+    .project-card.reverse-layout {
+        flex-direction: column; /* Stack image and text vertically */
+        padding: 20px;
+    }
+
+    .project-image {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+}
